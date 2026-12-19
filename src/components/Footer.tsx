@@ -28,6 +28,9 @@ export function Footer() {
               {[
                 { label: 'About', href: '#about' },
                 { label: 'Technology', href: '#technology' },
+                { label: 'EcoFuse Paper', href: '#paper' },
+                { label: 'EcoFuse Bio-X', href: '#bio-x' },
+                { label: 'Presentation', href: '#presentation' },
                 { label: 'Products', href: '#products' },
                 { label: 'Impact', href: '#impact' },
                 { label: 'FAQ', href: '#faq' },

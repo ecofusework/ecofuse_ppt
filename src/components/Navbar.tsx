@@ -5,6 +5,9 @@ const navLinks = [
   { label: 'About', href: '#about' },
   { label: 'Problem', href: '#problem' },
   { label: 'Technology', href: '#technology' },
+  { label: 'EcoFuse Paper', href: '#paper' },
+  { label: 'EcoFuse Bio-X', href: '#bio-x' },
+  { label: 'Presentation', href: '#presentation' },
   { label: 'Products', href: '#products' },
   { label: 'Impact', href: '#impact' },
   { label: 'FAQ', href: '#faq' },
@@ -45,12 +48,12 @@ export function Navbar() {
           </span>
         </a>
 
-        <div className="hidden lg:flex items-center gap-1">
+        <div className="hidden lg:flex items-center gap-0.5">
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="px-4 py-2 rounded-full text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary-700 dark:hover:text-primary-300 hover:bg-primary-50 dark:hover:bg-primary-900/20 transition-all duration-300"
+              className="px-3 py-2 rounded-full text-xs xl:text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary-700 dark:hover:text-primary-300 hover:bg-primary-50 dark:hover:bg-primary-900/20 transition-all duration-300"
             >
               {link.label}
             </a>
